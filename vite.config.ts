@@ -5,6 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/spam-email-classifier/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
