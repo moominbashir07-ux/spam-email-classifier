@@ -1,0 +1,6 @@
+prediction:
+  model_path: "models/best_model.joblib"
+  vectorizer_path: "models/vectorizer.joblib"
+  cache_capacity: 5000
+  threshold: 0.5
+  enable_caching: true

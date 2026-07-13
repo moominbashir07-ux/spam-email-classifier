@@ -1,0 +1,9 @@
+features:
+  vectorizer_type: "tfidf"  # Supported: "tfidf", "count"
+  ngram_range: "unigram_bigram" # Supported: "unigram", "bigram", "trigram", "unigram_bigram", "unigram_bigram_trigram"
+  max_features: 5000
+  min_df: 2
+  max_df: 0.95
+  binary: false
+  smooth_idf: true
+  sublinear_tf: true

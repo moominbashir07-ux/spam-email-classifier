@@ -1,0 +1,18 @@
+pipeline:
+  lowercase: true
+  unicode_normalization: true
+  remove_html: true
+  remove_urls: true
+  remove_emails: true
+  remove_phone: true
+  remove_currency: false
+  remove_emoji: true
+  expand_contractions: true
+  remove_punctuation: true
+  normalize_spaces: true
+  tokenizer: "word"
+  remove_stopwords: true
+  stemmer: "none"
+  lemmatizer: "wordnet"
+  normalize_repeated_chars: true
+  normalize_numbers: true

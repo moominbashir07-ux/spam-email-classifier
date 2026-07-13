@@ -1,0 +1,5 @@
+*       @core-maintainers
+/backend/ @mlops-team @backend-team
+/src/     @frontend-team
+/docs/    @tech-writers
+/.github/ @devops-team

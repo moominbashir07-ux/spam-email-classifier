@@ -1,0 +1,18 @@
+model:
+  type: "logistic_regression"  # Options: "naive_bayes", "logistic_regression", "linear_svm"
+  params:
+    penalty: "l2"
+    C: 1.0
+    solver: "lbfgs"
+    max_iter: 200
+    random_state: 42
+  
+cross_validation:
+  enabled: true
+  n_splits: 5
+  shuffle: true
+  random_state: 42
+
+paths:
+  save_dir: "models"
+  model_name: "best_model.joblib"
